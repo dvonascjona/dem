@@ -1,0 +1,19 @@
+{
+  "name": "video-fetcher",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Playwright-based Douyin video fetcher with single-video and user-page collection flows.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "playwright": "^1.52.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
